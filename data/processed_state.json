@@ -1,0 +1,142 @@
+{
+  "emails": {
+    "1": {
+      "category": "Important",
+      "actions": [
+        {
+          "task": "Prepare status updates and blockers for project standup meeting",
+          "deadline": "tomorrow 10:00 AM"
+        },
+        {
+          "task": "Attend project standup meeting",
+          "deadline": "tomorrow 10:00 AM"
+        }
+      ]
+    },
+    "2": {
+      "category": "Newsletter",
+      "actions": []
+    },
+    "3": {
+      "category": "Spam",
+      "actions": [
+        {
+          "task": "Send bank details to claim prize",
+          "deadline": ""
+        }
+      ]
+    },
+    "4": {
+      "category": "To-Do",
+      "actions": [
+        {
+          "task": "Review PR on email productivity agent project",
+          "deadline": "tomorrow EOD"
+        }
+      ]
+    },
+    "5": {
+      "category": "Important",
+      "actions": [
+        {
+          "task": "Confirm interview schedule",
+          "deadline": "Friday, 3 PM"
+        }
+      ]
+    },
+    "6": {
+      "category": "Important",
+      "actions": [
+        {
+          "task": "Send summary and proposed timeline for Phase 2",
+          "deadline": "2024-12-02"
+        }
+      ]
+    },
+    "7": {
+      "category": "To-Do",
+      "actions": [
+        {
+          "task": "Pay subscription invoice",
+          "deadline": ""
+        }
+      ]
+    },
+    "8": {
+      "category": "To-Do",
+      "actions": [
+        {
+          "task": "Respond to weekend plan invitation",
+          "deadline": "this weekend"
+        }
+      ]
+    },
+    "9": {
+      "category": "To-Do",
+      "actions": [
+        {
+          "task": "Write test cases",
+          "deadline": "next Wednesday"
+        },
+        {
+          "task": "Update documentation",
+          "deadline": "next Wednesday"
+        },
+        {
+          "task": "Prepare rollback plan",
+          "deadline": "next Wednesday"
+        }
+      ]
+    },
+    "10": {
+      "category": "Important",
+      "actions": []
+    }
+  },
+  "drafts": [
+    {
+      "id": 1,
+      "email_context_id": 1,
+      "subject": "Re: Project Standup Meeting Tomorrow",
+      "body": "```json\n{\n  \"subject\": \"Re: Project Standup Meeting Tomorrow\",\n  \"body\": \"Hi Manager, thank you for scheduling the project standup meeting for tomorrow at 10:00 AM. Could you please share a tentative agenda for the meeting? I will make sure to come prepared with my status updates and any blockers. Looking forward to the meeting.\",\n  \"suggested_follow_ups\": [\n    \"Send a reminder to the team about the meeting\",\n    \"Review project status and prepare updates\",\n    \"Arrive 10 minutes early to the meeting\"\n  ]\n}\n```",
+      "suggested_follow_ups": [],
+      "metadata": {
+        "category": null,
+        "actions": null
+      }
+    },
+    {
+      "id": 2,
+      "email_context_id": 1,
+      "subject": "Re: Project Standup Meeting Tomorrow",
+      "body": "```json\n{\n  \"subject\": \"Re: Project Standup Meeting Tomorrow\",\n  \"body\": \"Hi Manager, thank you for organizing the project standup meeting tomorrow at 10:00 AM. Could you please share a tentative agenda for the meeting so I can prepare accordingly? I'm looking forward to discussing my status updates and any blockers. Best regards\",\n  \"suggested_follow_ups\": [\"Review project status updates\", \"Prepare to discuss blockers\", \"Check for any additional meeting materials\"]\n}\n```",
+      "suggested_follow_ups": [],
+      "metadata": {
+        "category": null,
+        "actions": null
+      }
+    },
+    {
+      "id": 3,
+      "email_context_id": 2,
+      "subject": "Re: Your Weekly Tech Newsletter",
+      "body": "```json\n{\n  \"subject\": \"Re: Your Weekly Tech Newsletter\",\n  \"body\": \"Dear Tech Updates, thank you for sharing this week's top stories in AI, cybersecurity, and cloud computing. I appreciate the updates and look forward to reviewing them. Best regards, [User's Name]\",\n  \"suggested_follow_ups\": [\n    \"Review the newsletter and consider reaching out if there are any specific topics of interest\",\n    \"Consider subscribing to additional newsletters or resources for further industry insights\"\n  ]\n}\n```",
+      "suggested_follow_ups": [],
+      "metadata": {
+        "category": null,
+        "actions": null
+      }
+    },
+    {
+      "id": 4,
+      "email_context_id": 1,
+      "subject": "Re: Project Standup Meeting Tomorrow",
+      "body": "```json\n{\n  \"subject\": \"Re: Project Standup Meeting Tomorrow\",\n  \"body\": \"Hi Manager, thank you for letting us know about the project standup meeting tomorrow at 10:00 AM. Could you please share a tentative agenda for the meeting so we can prepare accordingly? I'm looking forward to discussing our status updates and any blockers. Best regards, [Your Name]\",\n  \"suggested_follow_ups\": [\n    \"Review project status updates\",\n    \"Prepare to discuss blockers\",\n    \"Check for any additional meeting materials\"\n  ]\n}\n```",
+      "suggested_follow_ups": [],
+      "metadata": {
+        "category": null,
+        "actions": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "sender": "manager@company.com",
+    "subject": "Project Standup Meeting Tomorrow",
+    "timestamp": "2025-11-27T09:30:00",
+    "body": "Hi,\n\nLet's have our daily project standup tomorrow at 10:00 AM. Please be prepared with your status updates and any blockers.\n\nThanks,\nManager"
+  },
+  {
+    "id": 2,
+    "sender": "newsletter@techupdates.com",
+    "subject": "Your Weekly Tech Newsletter",
+    "timestamp": "2025-11-27T07:10:00",
+    "body": "Hello subscriber,\n\nHere are this week's top stories in AI, cybersecurity, and cloud computing.\n\nBest,\nTech Updates"
+  },
+  {
+    "id": 3,
+    "sender": "unknown-winner@spam-lotto.com",
+    "subject": "You WON $1,000,000!!!",
+    "timestamp": "2025-11-26T22:15:00",
+    "body": "Congratulations! You have been selected to win a cash prize. Please send your bank details to claim.\n\nHurry!"
+  },
+  {
+    "id": 4,
+    "sender": "teammate@company.com",
+    "subject": "Code Review Request",
+    "timestamp": "2025-11-26T15:40:00",
+    "body": "Hey,\n\nCould you review my latest PR on the email productivity agent project by tomorrow EOD?\n\nThanks!"
+  },
+  {
+    "id": 5,
+    "sender": "hr@company.com",
+    "subject": "Interview Schedule Confirmation",
+    "timestamp": "2025-11-25T11:05:00",
+    "body": "Dear Candidate,\n\nWe would like to schedule a 45-minute interview with you on Friday at 3 PM. Please confirm if this time works for you.\n\nRegards,\nHR"
+  },
+  {
+    "id": 6,
+    "sender": "client@bigcorp.com",
+    "subject": "Requirements Clarification for Phase 2",
+    "timestamp": "2025-11-25T16:20:00",
+    "body": "Hi,\n\nWe have a few questions regarding the Phase 2 deliverables. Could you please send us a short summary and a proposed timeline by Monday?\n\nBest,\nClient"
+  },
+  {
+    "id": 7,
+    "sender": "billing@saas-tool.com",
+    "subject": "Invoice for Your Subscription",
+    "timestamp": "2025-11-24T10:00:00",
+    "body": "Hello,\n\nYour invoice for this month's subscription is attached. Please pay before the due date to avoid service interruption.\n\nThank you."
+  },
+  {
+    "id": 8,
+    "sender": "friend@example.com",
+    "subject": "Weekend Plan?",
+    "timestamp": "2025-11-23T18:30:00",
+    "body": "Hey,\n\nAre you free this weekend? We were thinking of going for a movie and dinner. Let me know.\n\nCheers!"
+  },
+  {
+    "id": 9,
+    "sender": "project-lead@company.com",
+    "subject": "Deployment Checklist Tasks",
+    "timestamp": "2025-11-23T09:00:00",
+    "body": "Hi team,\n\nBefore the deployment scheduled for next Wednesday, please complete the checklist: 1) Write test cases, 2) Update documentation, 3) Prepare rollback plan.\n\nRegards,\nProject Lead"
+  },
+  {
+    "id": 10,
+    "sender": "support@randomservice.com",
+    "subject": "Password Reset Confirmation",
+    "timestamp": "2025-11-22T13:45:00",
+    "body": "Hi,\n\nYour password has been successfully reset. If this wasn't you, please contact support immediately.\n\nRegards,\nSupport Team"
+  }
+]
